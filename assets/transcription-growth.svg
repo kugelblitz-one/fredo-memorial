@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="title desc">
+<title id="title">Monthly voice transcription users, 2024 and 2025</title>
+<desc id="desc">All 24 months, with a zero-based scale. Users grew from 1,074 in January 2024 to 4,424 in December 2024, peaked at 5,512 in May 2025, and ended December 2025 at 4,690. Monthly averages: 2,406 in 2024 and 4,967 in 2025.</desc>
+<g font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#4b655c">
+<line x1="56" y1="220.0" x2="536" y2="220.0" stroke="#d8e3d9"/>
+<text x="47" y="226.0" text-anchor="end">0</text>
+<line x1="56" y1="160.0" x2="536" y2="160.0" stroke="#d8e3d9"/>
+<text x="47" y="166.0" text-anchor="end">2,000</text>
+<line x1="56" y1="100.0" x2="536" y2="100.0" stroke="#d8e3d9"/>
+<text x="47" y="106.0" text-anchor="end">4,000</text>
+<line x1="56" y1="40.0" x2="536" y2="40.0" stroke="#d8e3d9"/>
+<text x="47" y="46.0" text-anchor="end">6,000</text>
+<polygon points="56,220 56.00,187.78 76.87,184.21 97.74,177.55 118.61,168.67 139.48,162.19 160.35,154.27 181.22,144.19 202.09,137.62 222.96,135.22 243.83,126.52 264.70,108.40 285.57,87.28 306.43,77.56 327.30,70.75 348.17,55.21 369.04,60.55 389.91,54.64 410.78,69.94 431.65,61.87 452.52,79.51 473.39,76.69 494.26,88.27 515.13,77.65 536.00,79.30 536,220" fill="#e8f0e7"/>
+<line x1="296" y1="40" x2="296" y2="220" stroke="#b9cebc" stroke-dasharray="4 5"/>
+<polyline points="56.00,187.78 76.87,184.21 97.74,177.55 118.61,168.67 139.48,162.19 160.35,154.27 181.22,144.19 202.09,137.62 222.96,135.22 243.83,126.52 264.70,108.40 285.57,87.28 306.43,77.56 327.30,70.75 348.17,55.21 369.04,60.55 389.91,54.64 410.78,69.94 431.65,61.87 452.52,79.51 473.39,76.69 494.26,88.27 515.13,77.65 536.00,79.30" fill="none" stroke="#14785e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56.00" cy="187.78" r="3" fill="#14785e"><title>2024-01: 1,074 users</title></circle>
+<circle cx="76.87" cy="184.21" r="3" fill="#14785e"><title>2024-02: 1,193 users</title></circle>
+<circle cx="97.74" cy="177.55" r="3" fill="#14785e"><title>2024-03: 1,415 users</title></circle>
+<circle cx="118.61" cy="168.67" r="3" fill="#14785e"><title>2024-04: 1,711 users</title></circle>
+<circle cx="139.48" cy="162.19" r="3" fill="#14785e"><title>2024-05: 1,927 users</title></circle>
+<circle cx="160.35" cy="154.27" r="3" fill="#14785e"><title>2024-06: 2,191 users</title></circle>
+<circle cx="181.22" cy="144.19" r="3" fill="#14785e"><title>2024-07: 2,527 users</title></circle>
+<circle cx="202.09" cy="137.62" r="3" fill="#14785e"><title>2024-08: 2,746 users</title></circle>
+<circle cx="222.96" cy="135.22" r="3" fill="#14785e"><title>2024-09: 2,826 users</title></circle>
+<circle cx="243.83" cy="126.52" r="3" fill="#14785e"><title>2024-10: 3,116 users</title></circle>
+<circle cx="264.70" cy="108.40" r="3" fill="#14785e"><title>2024-11: 3,720 users</title></circle>
+<circle cx="285.57" cy="87.28" r="3" fill="#14785e"><title>2024-12: 4,424 users</title></circle>
+<circle cx="306.43" cy="77.56" r="3" fill="#14785e"><title>2025-01: 4,748 users</title></circle>
+<circle cx="327.30" cy="70.75" r="3" fill="#14785e"><title>2025-02: 4,975 users</title></circle>
+<circle cx="348.17" cy="55.21" r="3" fill="#14785e"><title>2025-03: 5,493 users</title></circle>
+<circle cx="369.04" cy="60.55" r="3" fill="#14785e"><title>2025-04: 5,315 users</title></circle>
+<circle cx="389.91" cy="54.64" r="3" fill="#14785e"><title>2025-05: 5,512 users</title></circle>
+<circle cx="410.78" cy="69.94" r="3" fill="#14785e"><title>2025-06: 5,002 users</title></circle>
+<circle cx="431.65" cy="61.87" r="3" fill="#14785e"><title>2025-07: 5,271 users</title></circle>
+<circle cx="452.52" cy="79.51" r="3" fill="#14785e"><title>2025-08: 4,683 users</title></circle>
+<circle cx="473.39" cy="76.69" r="3" fill="#14785e"><title>2025-09: 4,777 users</title></circle>
+<circle cx="494.26" cy="88.27" r="3" fill="#14785e"><title>2025-10: 4,391 users</title></circle>
+<circle cx="515.13" cy="77.65" r="3" fill="#14785e"><title>2025-11: 4,745 users</title></circle>
+<circle cx="536.00" cy="79.30" r="3" fill="#14785e"><title>2025-12: 4,690 users</title></circle>
+<text x="56.00" y="254" text-anchor="start">Jan 24</text>
+<text x="181.22" y="254" text-anchor="middle">Jul 24</text>
+<text x="306.43" y="254" text-anchor="middle">Jan 25</text>
+<text x="431.65" y="254" text-anchor="middle">Jul 25</text>
+<text x="536.00" y="254" text-anchor="end">Dec 25</text>
+</g></svg>
