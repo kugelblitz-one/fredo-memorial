@@ -13,3 +13,5 @@ GitHub Pages is enabled from main / (root) for review, as requested on December 
 Simplified to a single screen following Ron's feedback. The page contains the wordmark, December 31 date, a short thank-you and one link to ripper234.com. Charts, screenshots, testimonial sections and extended story were removed from the page. Prior media assets are retained in the repository but are not loaded.
 
 Verified in Chrome at desktop size, 390 x 844 and 320 x 568: no horizontal or vertical overflow at these default text sizes. One external link and noindex retained. The public github.io review preview is updated; no custom-domain or DNS changes.
+
+The first compact draft was too short for the user. Expanded to three concise paragraphs covering the origin, practical uses, closure and thanks. Final version reviewed at desktop and 390 x 844 mobile with no overflow. Smaller screens and enlarged text may scroll naturally.
