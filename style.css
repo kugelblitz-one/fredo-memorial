@@ -20,13 +20,11 @@ body {
 }
 .farewell { width: 100%; max-width: 550px; }
 .wordmark {
+  display: block;
+  width: 145px;
+  height: auto;
   margin-bottom: 36px;
-  font-size: 38px;
-  font-weight: 800;
-  letter-spacing: -2px;
-  line-height: 1;
 }
-.wordmark span { color: var(--green); }
 p { margin: 0; }
 .date { margin-bottom: 16px; color: var(--muted); font-size: 13px; line-height: 1.5; }
 h1 {
