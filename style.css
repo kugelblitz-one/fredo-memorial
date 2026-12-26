@@ -22,7 +22,10 @@ body {
 .wordmark {
   display: block;
   width: 145px;
-  height: auto;
+  height: 48px;
+  background-color: var(--ink);
+  -webkit-mask: url("assets/fredo-logo.png") center / contain no-repeat;
+  mask: url("assets/fredo-logo.png") center / contain no-repeat;
   margin-bottom: 36px;
 }
 p { margin: 0; }
